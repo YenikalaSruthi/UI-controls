@@ -1,0 +1,13 @@
+<mvc:View controllerName="com.candy.project1.project1.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+    <Text id="Text1" text="BTP is an acronym with several common meanings, most prominently SAP Business Technology Platform, a suite for integrating, extending, and building business apps with AI, and Bengaluru Traffic Police, managing traffic in Bangalore">
+    </Text>
+       <Text id="Text2" text="BTP is an acronym with several common meanings, most prominently SAP Business Technology Platform, a suite for integrating, extending, and building business apps with AI, and Bengaluru Traffic Police, managing traffic in Bangalore">
+       </Text>
+    </content>
+
+    </Page>
+</mvc:View>
